@@ -1,10 +1,10 @@
 {
   "leger": {
-    "code": 220,
-    "nom": "2.2",
-    "url": "https://github.com/nadirghailani97-netizen/trio-caisse-telechargements/releases/download/android-v2.2/Caissbox.apk",
-    "taille": 86742770,
-    "sha256": "d6dc8f2d744dcdbf5a7ebf5502d334d18b51c0d524f620d1ca7b8d549cac32a9"
+    "code": 221,
+    "nom": "2.3",
+    "url": "https://github.com/nadirghailani97-netizen/trio-caisse-telechargements/releases/download/android-v2.3/Caissbox.apk",
+    "taille": 86743002,
+    "sha256": "3373840dd9d4954aa3e991f62fb535731bdfbc2cc58023bfb10d6cb5ed0afc72"
   },
   "firefox": {
     "code": 220,
