@@ -1,16 +1,16 @@
 {
   "leger": {
-    "code": 236,
-    "nom": "3.3",
-    "url": "https://github.com/nadirghailani97-netizen/trio-caisse-telechargements/releases/download/android-v3.3/Caissbox.apk",
-    "taille": 88357205,
-    "sha256": "b45f7c88ac2ce0a30a03ee57b32a538fce1ac85fb5758eebbad50e74071d8d46"
+    "code": 237,
+    "nom": "3.4",
+    "url": "https://github.com/nadirghailani97-netizen/trio-caisse-telechargements/releases/download/android-v3.4/Caissbox.apk",
+    "taille": 88357185,
+    "sha256": "1b92f55b31119a8979737ccf7c1eb2c150d17c8f6f8c688cfb4c72e4ddcade46"
   },
   "firefox": {
-    "code": 236,
-    "nom": "3.3",
-    "url": "https://github.com/nadirghailani97-netizen/trio-caisse-telechargements/releases/download/android-v3.3/Caissbox-Firefox.apk",
-    "taille": 234977332,
-    "sha256": "cc40a9d1342dc40efcec28014633a04e6f524b85a32958daed8b71003444c85b"
+    "code": 237,
+    "nom": "3.4",
+    "url": "https://github.com/nadirghailani97-netizen/trio-caisse-telechargements/releases/download/android-v3.4/Caissbox-Firefox.apk",
+    "taille": 234977376,
+    "sha256": "de6ed0e745735faa00f5162b746ac0c1f49136b33275cbccb6b23abd55b71258"
   }
 }
